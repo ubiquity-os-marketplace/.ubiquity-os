@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T02:14:39.746Z",
+  "generated_at": "2026-12-04T04:16:15.445Z",
   "source_org": "ubiquity-os-marketplace",
   "repo_state": {
     ".github": {
@@ -10,7 +10,7 @@
       "manifest_source": null
     },
     ".ubiquity-os": {
-      "pushed_at": "2026-12-01T21:01:45Z",
+      "pushed_at": "2026-12-03T02:14:41Z",
       "default_branch": "main",
       "artifact_ref": "dist/main",
       "manifest_ref": null,
