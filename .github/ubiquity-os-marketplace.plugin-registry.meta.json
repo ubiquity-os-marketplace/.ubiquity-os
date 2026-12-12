@@ -1,107 +1,107 @@
 {
-  "generated_at": "2026-12-11T19:31:44.111Z",
+  "generated_at": "2026-12-12T18:10:40.785Z",
   "source_org": "ubiquity-os-marketplace",
   "repo_state": {
     ".github": {
-      "pushed_at": "2026-01-29T07:32:33Z",
+      "pushed_at": "2026-12-12T03:23:00Z",
       "default_branch": "main",
       "artifact_ref": "dist/main",
       "manifest_ref": null,
       "manifest_source": null
     },
     ".ubiquity-os": {
-      "pushed_at": "2026-12-10T18:08:41Z",
+      "pushed_at": "2026-12-11T19:31:46Z",
       "default_branch": "main",
       "artifact_ref": "dist/main",
       "manifest_ref": null,
       "manifest_source": null
     },
     "command-config": {
-      "pushed_at": "2026-04-21T17:25:03Z",
+      "pushed_at": "2026-12-12T06:14:52Z",
       "default_branch": "development",
       "artifact_ref": "dist/development",
       "manifest_ref": "dist/development",
       "manifest_source": "artifact"
     },
     "command-query": {
-      "pushed_at": "2026-04-22T04:42:05Z",
+      "pushed_at": "2026-12-12T06:12:42Z",
       "default_branch": "development",
       "artifact_ref": "dist/development",
       "manifest_ref": "dist/development",
       "manifest_source": "artifact"
     },
     "command-start-stop": {
-      "pushed_at": "2026-10-25T05:42:00Z",
+      "pushed_at": "2026-12-12T13:52:06Z",
       "default_branch": "development",
       "artifact_ref": "dist/development",
       "manifest_ref": "dist/development",
       "manifest_source": "artifact"
     },
     "command-wallet": {
-      "pushed_at": "2026-04-21T17:27:25Z",
+      "pushed_at": "2026-12-12T06:13:34Z",
       "default_branch": "development",
       "artifact_ref": "dist/development",
       "manifest_ref": "dist/development",
       "manifest_source": "artifact"
     },
     "daemon-disqualifier": {
-      "pushed_at": "2026-04-21T17:24:46Z",
+      "pushed_at": "2026-12-12T06:13:24Z",
       "default_branch": "development",
       "artifact_ref": "dist/development",
       "manifest_ref": "dist/development",
       "manifest_source": "artifact"
     },
     "daemon-merging": {
-      "pushed_at": "2026-04-21T17:23:23Z",
+      "pushed_at": "2026-12-12T06:13:26Z",
       "default_branch": "development",
       "artifact_ref": "dist/development",
       "manifest_ref": "dist/development",
       "manifest_source": "artifact"
     },
     "daemon-planner": {
-      "pushed_at": "2026-04-21T17:24:39Z",
+      "pushed_at": "2026-12-12T06:12:08Z",
       "default_branch": "development",
       "artifact_ref": "dist/development",
       "manifest_ref": "dist/development",
       "manifest_source": "artifact"
     },
     "daemon-pricing": {
-      "pushed_at": "2026-04-22T04:58:35Z",
+      "pushed_at": "2026-12-12T13:50:19Z",
       "default_branch": "development",
       "artifact_ref": "dist/development",
       "manifest_ref": "dist/development",
       "manifest_source": "artifact"
     },
     "daemon-spec-rewriter": {
-      "pushed_at": "2026-04-21T17:25:18Z",
+      "pushed_at": "2026-12-12T06:14:36Z",
       "default_branch": "development",
       "artifact_ref": "dist/development",
       "manifest_ref": "dist/development",
       "manifest_source": "artifact"
     },
     "daemon-task-matcher": {
-      "pushed_at": "2026-04-21T17:24:22Z",
+      "pushed_at": "2026-12-12T06:14:59Z",
       "default_branch": "development",
       "artifact_ref": "dist/development",
       "manifest_ref": "dist/development",
       "manifest_source": "artifact"
     },
     "daemon-xp": {
-      "pushed_at": "2026-04-21T17:25:00Z",
+      "pushed_at": "2026-12-12T13:52:46Z",
       "default_branch": "development",
       "artifact_ref": "dist/development",
       "manifest_ref": "dist/development",
       "manifest_source": "artifact"
     },
     "text-conversation-rewards": {
-      "pushed_at": "2026-06-04T20:14:07Z",
+      "pushed_at": "2026-12-12T13:53:22Z",
       "default_branch": "development",
       "artifact_ref": "dist/development",
       "manifest_ref": "dist/development",
       "manifest_source": "artifact"
     },
     "text-vector-embeddings": {
-      "pushed_at": "2026-04-21T17:24:50Z",
+      "pushed_at": "2026-12-12T13:44:47Z",
       "default_branch": "development",
       "artifact_ref": "dist/development",
       "manifest_ref": "dist/development",
